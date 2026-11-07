@@ -65,7 +65,7 @@ body {
 }
 
 .img {
-  height: 100vw;
+  height: 50vw;
   width: 100%;
   object-fit: cover;
 }
