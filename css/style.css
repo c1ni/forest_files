@@ -31,31 +31,56 @@ a, button, input, label {
 
 body {
   background-color: var(--color-bg);
-  height: 150vw;
 }
 
 #textbox {
-  margin-top: 1em;
-  margin-left: 1.2em;
+  height: 100%;
+  margin: 1em;
 }
 
 .text_dia {
   width: 40vw;
-  font-family: 'helvetica';
-  color: black;
+  font-family: 'times';
+  color: #c7c947;
   text-decoration: none;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 14px;
   white-space: nowrap;
+  margin-left: 1em;
+}
+
+.text_dia1 {
+  width: 40vw;
+  font-family: 'times';
+  color: blue;
+  text-decoration: none;
+  font-size: 14px;
+  line-height: 14px;
+  white-space: nowrap;
+  margin-left: 1vw;
 }
 
 
-#head_border {
-  padding: 10px;
-  border-bottom: 1px solid #f2f2f2;
-  font-size: 12px;
+.text_dia_link {
+  width: 40vw;
+  font-family: 'times';
+  color: blue;
+  text-decoration: none;
+  font-size: 14px;
   line-height: 14px;
-  font-family: 'helvetica';
+  white-space: nowrap;
+  margin-left: 1em;
+  margin-bottom: 0.5em;
+
+}
+
+
+
+#head_border {
+  border-bottom: 1px dotted lightgrey;
+  border-right: 1px dotted lightgrey;
+  line-height: 12px;
+  margin-left: 1em;
 }
 
 .start {
@@ -65,7 +90,10 @@ body {
 }
 
 .img {
-  height: 50vw;
   width: 100%;
   object-fit: cover;
+}
+
+link {
+  text-decoration: none;
 }
