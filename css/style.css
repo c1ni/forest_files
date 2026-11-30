@@ -33,9 +33,9 @@ body {
   background-color: var(--color-bg);
 }
 
-#textbox {
-  height: 100%;
-  margin: 1em;
+
+#menu {
+  padding: 1em;
 }
 
 .text_dia {
@@ -62,7 +62,7 @@ body {
 
 
 .text_dia_link {
-  width: 18vw;
+  width: 23vw;
   font-family: 'times';
   background-color: blue;
   color: white;
@@ -76,7 +76,7 @@ body {
 }
 
 .text_dia_link_1 {
-  width: 10vw;
+  width: 13vw;
   font-family: 'times';
   background-color: #c7c947;
   color: white;
@@ -94,9 +94,7 @@ a {
 }
 
 #head_border {
-  border-bottom: 1px dotted lightgrey;
-  border-right: 1px dotted lightgrey;
-  line-height: 12px;
+  border-bottom: 1px solid lightgrey;
 }
 
 .start {
@@ -106,8 +104,8 @@ a {
 }
 
 .img {
-  width: 100%;
+  width: 100vw;
   object-fit: cover;
   margin-left: 1vw;
-  background-size: cover; 
+
 }
